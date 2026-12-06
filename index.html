@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Учимся создавать сайты — Design a Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">WebStart</div>
+      <nav class="nav">
+        <a href="#about">О проекте</a>
+        <a href="#features">Возможности</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#checklist">Чеклист</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Главный баннер -->
+  <section class="hero">
+    <div class="container">
+      <h1>Design a Website</h1>
+      <p class="hero-subtitle">Создай свой первый сайт с помощью HTML и CSS. Просто. Красиво. Бесплатно.</p>
+      <a href="#about" class="btn">Начать знакомство</a>
+    </div>
+  </section>
+
+  <!-- О чём сайт -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Что рекламирует этот сайт?</h2>
+      <p>Этот сайт показывает, как легко начать создавать веб-страницы. Он предназначен для школьников и начинающих, которые хотят понять основы HTML и CSS и опубликовать свой первый проект на GitHub Pages.</p>
+      
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Цель сайта</h3>
+          <p>Научить создавать простые, понятные и красивые одностраничные сайты.</p>
+        </div>
+        <div class="info-card">
+          <h3>Для кого</h3>
+          <p>Для учеников 5–9 классов и всех, кто делает первые шаги в веб-дизайне.</p>
+        </div>
+        <div class="info-card">
+          <h3>Что внутри</h3>
+          <p>Примеры структуры, полезные советы и готовый шаблон, который можно изменить.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ключевые возможности -->
+  <section id="features" class="section section-alt">
+    <div class="container">
+      <h2>Ключевые особенности</h2>
+      <ul class="features-list">
+        <li><strong>Чистый HTML</strong> — понятная структура без лишних сложностей</li>
+        <li><strong>Современный CSS</strong> — красивый внешний вид и адаптивность</li>
+        <li><strong>Одна страница</strong> — всё важное собрано в одном месте</li>
+        <li><strong>Готов к GitHub Pages</strong> — можно опубликовать за 5 минут</li>
+        <li><strong>Легко изменить</strong> — замените тексты и цвета под себя</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Галерея / иллюстрации -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2>Логотипы и иллюстрации</h2>
+      <p>Ниже — примеры изображений, которые можно использовать на своём сайте (здесь — бесплатные placeholder-картинки):</p>
+      
+      <div class="gallery">
+        <figure>
+          <img src="https://picsum.photos/id/0/400/260" alt="Работа за компьютером">
+          <figcaption>Работа за компьютером</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/id/2/400/260" alt="Ноутбук и код">
+          <figcaption>Ноутбук с кодом</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/id/180/400/260" alt="Дизайн интерфейса">
+          <figcaption>Создание дизайна</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Чеклист из задания -->
+  <section id="checklist" class="section section-alt">
+    <div class="container">
+      <h2>Website Design Checklist</h2>
+      <p>Проверь свой сайт по этому списку (как в задании):</p>
+      
+      <div class="checklist">
+        <label><input type="checkbox" checked> Использовал заголовок, показывающий тему сайта</label>
+        <label><input type="checkbox" checked> Добавил хотя бы один подзаголовок для организации информации</label>
+        <label><input type="checkbox" checked> Использовал релевантные изображения (без нарушения авторских прав)</label>
+        <label><input type="checkbox"> Добавил другой вид медиа (например, видео)</label>
+        <label><input type="checkbox" checked> Организовал информацию в абзацы</label>
+        <label><input type="checkbox" checked> Добавил гиперссылки и проверил, что они работают</label>
+        <label><input type="checkbox" checked> Текст легко читается (цвет, размер, межстрочный интервал)</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- Словарь -->
+  <section class="section">
+    <div class="container">
+      <h2>Vocabulary (полезные слова)</h2>
+      <div class="vocab-grid">
+        <div class="vocab-item"><strong>HTML</strong> — язык разметки страницы</div>
+        <div class="vocab-item"><strong>CSS</strong> — язык стилей (внешний вид)</div>
+        <div class="vocab-item"><strong>Header</strong> — шапка сайта</div>
+        <div class="vocab-item"><strong>Section</strong> — раздел страницы</div>
+        <div class="vocab-item"><strong>Responsive</strong> — адаптивный (удобный на телефоне)</div>
+        <div class="vocab-item"><strong>GitHub Pages</strong> — бесплатный хостинг для сайтов</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты / футер -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <h2>Готово к публикации!</h2>
+      <p>Этот сайт создан как учебное задание. Ты можешь скачать файлы, изменить тексты и картинки, а потом загрузить его на GitHub Pages.</p>
+      <p class="copyright">© 2025 WebStart • Сделано для школьного проекта</p>
+    </div>
+  </footer>
+
+</body>
+</html>
